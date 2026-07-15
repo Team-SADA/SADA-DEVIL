@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]

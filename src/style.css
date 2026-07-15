@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=DM+Mono:wght@400;500&display=swap');
+
+:root { color-scheme: dark; font-family: "DM Mono", monospace; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #0b0c10; color: #f2eee6; }
+body {
+  display: grid; place-items: center; overflow-x: hidden; touch-action: none;
+  background-image: radial-gradient(circle at 15% 15%, #252834 0, transparent 30rem), radial-gradient(circle at 85% 90%, #2b181b 0, transparent 30rem);
+}
+.shell { width: min(100%, 1320px); padding: 16px 20px 22px; }
+header { height: 54px; display: flex; align-items: center; justify-content: space-between; letter-spacing: .1em; }
+.logo { font: 400 clamp(22px, 3vw, 31px) "Black Han Sans", sans-serif; }
+.logo span { color: #ff3b3b; }
+.meta { color: #777b88; font-size: 11px; }
+#game { overflow: hidden; border: 1px solid #30333e; border-radius: 10px; background: #ded9ce; box-shadow: 0 24px 70px #0009; }
+#game canvas { display: block; width: 100% !important; height: auto !important; }
+footer { padding-top: 12px; text-align: center; color: #777b88; font-size: 11px; }
+.controls { display: none; justify-content: space-between; padding-top: 12px; }
+.controls div { display: flex; gap: 9px; }
+.controls button {
+  width: 68px; height: 56px; border: 1px solid #424653; border-radius: 8px;
+  background: #1b1d25; color: white; font: 500 15px "DM Mono", monospace;
+  -webkit-tap-highlight-color: transparent;
+}
+.controls button.active { background: #ff3b3b; transform: translateY(2px); }
+.controls .jump { width: 104px; }
+@media (pointer: coarse), (max-width: 760px) {
+  body { place-items: start center; }
+  .shell { padding: 7px; }
+  header { height: 42px; }
+  .controls { display: flex; }
+  footer { display: none; }
+}
